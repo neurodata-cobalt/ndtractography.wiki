@@ -7,7 +7,7 @@
 3. Binary opening (erosion followed by dilation)
 4. Skeletonize
 5. Find Connected Components
-6. Quantify
+6. Quantify & save
 
 ## Flow diagram
 
