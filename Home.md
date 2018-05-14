@@ -11,3 +11,4 @@
 
 ## Flow diagram
 
+![](https://github.com/neurodata-cobalt/ndtractography/blob/master/doc/ndtractography_pipeline.PNG)
